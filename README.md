@@ -12,7 +12,7 @@ compliance basics without confusion.
 
 ---
 
-## 📌 What is GST Registration?
+##  What is GST Registration?
 
 GST Registration is the process by which a business gets registered under the  
 **Goods and Services Tax (GST) law in India** and receives a **GSTIN (GST Identification Number)**.
@@ -28,7 +28,7 @@ GST registration becomes mandatory.
 
 ---
 
-## 📌 Who Needs GST Registration?
+##  Who Needs GST Registration?
 
 GST registration is required in the following cases:
 
@@ -40,7 +40,7 @@ GST registration is required in the following cases:
 
 ---
 
-## 📌 Documents Required for GST Registration
+##  Documents Required for GST Registration
 
 Basic documents generally required:
 
@@ -52,7 +52,7 @@ Basic documents generally required:
 
 ---
 
-## 📑 Contents
+##  Contents
 
 - What is GST Registration?
 - Who Needs GST Registration
@@ -65,7 +65,7 @@ Basic documents generally required:
 - Additional Reference
 
 
-## 📌 GST Registration Process (Overview)
+##  GST Registration Process (Overview)
 
 1. Collect required documents  
 2. Apply online on GST portal  
@@ -76,7 +76,7 @@ The entire process is online and paperless.
 
 ---
 
-## 📌 What is Company Registration?
+##  What is Company Registration?
 
 Company Registration is the legal process of forming a business entity under  
 the **Companies Act, 2013**.
@@ -88,7 +88,7 @@ It gives your business:
 
 ---
 
-## 📌 Types of Company Registration in India
+##  Types of Company Registration in India
 
 Common business structures include:
 
@@ -102,7 +102,7 @@ Each structure has different compliance requirements and benefits.
 
 ---
 
-## 📌 Documents Required for Company Registration
+##  Documents Required for Company Registration
 
 Generally required documents include:
 
@@ -114,7 +114,7 @@ Generally required documents include:
 
 ---
 
-## 📌 Common Mistakes to Avoid
+##  Common Mistakes to Avoid
 
 - Delaying GST registration after crossing turnover limit  
 - Choosing the wrong business structure  
@@ -123,7 +123,7 @@ Generally required documents include:
 
 ---
 
-## 📌 Who is this Guide For?
+##  Who is this Guide For?
 
 This guide is useful for:
 - Small business owners  
@@ -134,7 +134,7 @@ This guide is useful for:
 
 ---
 
-## 📌 Additional Reference
+##  Additional Reference
 
 For readers who want a **more detailed explanation** of GST registration  
 and company registration in India, the following reference resources may help:
