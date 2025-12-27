@@ -134,13 +134,6 @@ This guide is useful for:
 
 ---
 
-##  Additional Reference
-
-For readers who want a **more detailed explanation** of GST registration  
-and company registration in India, the following reference resources may help:
-
-- GST Registration Guide: https://nkassociate.in/gst-registration/
-- Company Registration Guide: https://nkassociate.in/company-registration/
 
 
 ##  Disclaimer
