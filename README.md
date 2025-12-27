@@ -1,34 +1,34 @@
-
-# GST & Company Registration Guide (India)
+ GST & Company Registration Guide (India)
+ 
 Step-by-step beginner-friendly documentation for  
 GST Registration and Company Registration in India.
 
-This repository is a **beginner-friendly documentation guide** for understanding  
-**GST Registration and Company Registration in India**.
+This repository is a beginner-friendly documentation guide for understanding  
+GST Registration and Company Registration in India**.
 
-The content is written in **simple language**, using **real-life examples**, so that
+The content is written in simple language, using real-life examples, so that
 first-time entrepreneurs, freelancers, and small business owners can understand
 compliance basics without confusion.
 
 ---
 
-##  What is GST Registration?
+ What is GST Registration?
 
 GST Registration is the process by which a business gets registered under the  
-**Goods and Services Tax (GST) law in India** and receives a **GSTIN (GST Identification Number)**.
+Goods and Services Tax (GST) law in India and receives a GSTIN (GST Identification Number).
 
 Once registered, a business can:
 - Collect GST from customers
 - Pay GST to the government
 - Issue GST invoices legally
 
-### Simple example:
+Simple example:
 If you run a shop or provide services and your income crosses the prescribed limit,
 GST registration becomes mandatory.
 
 ---
 
-##  Who Needs GST Registration?
+  Who Needs GST Registration?
 
 GST registration is required in the following cases:
 
@@ -40,7 +40,7 @@ GST registration is required in the following cases:
 
 ---
 
-##  Documents Required for GST Registration
+ Documents Required for GST Registration
 
 Basic documents generally required:
 
@@ -52,7 +52,7 @@ Basic documents generally required:
 
 ---
 
-##  Contents
+  Contents
 
 - What is GST Registration?
 - Who Needs GST Registration
@@ -65,7 +65,7 @@ Basic documents generally required:
 - Additional Reference
 
 
-##  GST Registration Process (Overview)
+ GST Registration Process (Overview)
 
 1. Collect required documents  
 2. Apply online on GST portal  
@@ -76,10 +76,10 @@ The entire process is online and paperless.
 
 ---
 
-##  What is Company Registration?
+ What is Company Registration?
 
 Company Registration is the legal process of forming a business entity under  
-the **Companies Act, 2013**.
+the Companies Act, 2013.
 
 It gives your business:
 - A legal identity
@@ -88,7 +88,7 @@ It gives your business:
 
 ---
 
-##  Types of Company Registration in India
+Types of Company Registration in India
 
 Common business structures include:
 
@@ -102,7 +102,7 @@ Each structure has different compliance requirements and benefits.
 
 ---
 
-##  Documents Required for Company Registration
+ Documents Required for Company Registration
 
 Generally required documents include:
 
@@ -114,7 +114,7 @@ Generally required documents include:
 
 ---
 
-##  Common Mistakes to Avoid
+ Common Mistakes to Avoid
 
 - Delaying GST registration after crossing turnover limit  
 - Choosing the wrong business structure  
@@ -123,7 +123,7 @@ Generally required documents include:
 
 ---
 
-##  Who is this Guide For?
+ Who is this Guide For?
 
 This guide is useful for:
 - Small business owners  
@@ -136,9 +136,9 @@ This guide is useful for:
 
 
 
-##  Disclaimer
+ Disclaimer
 
-This repository is for **educational and informational purposes only**.
+This repository is for educational and informational purposes only.
 It does not constitute legal or professional advice.
 
 ---
