@@ -143,14 +143,14 @@ and company registration in India, the following reference resources may help:
 - Company Registration Guide: https://nkassociate.in/company-registration/
 
 
-## ⚠ Disclaimer
+##  Disclaimer
 
 This repository is for **educational and informational purposes only**.
 It does not constitute legal or professional advice.
 
 ---
 
-## ⭐ Contribution
+##  Contribution
 
 If you find this guide helpful, feel free to star the repository  
 or suggest improvements via pull requests.
